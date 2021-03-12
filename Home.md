@@ -6,4 +6,4 @@ Our goal is to produce a number of well specified technical outputs, including t
 
 We are developing EMEW with multiple goals, and intend that the functionality of EMEW should mesh with the data model being developed by the team supporting [Wikiproject: Early Modern England and Wales](https://www.wikidata.org/wiki/Wikidata:WikiProject_Early_Modern_England_and_Wales).
 
-A [Wikidata/Emew project charter](https://viaeregiae.org/wiki/Wikidata-EMEW) governs the relationship between Viae Regiae and the above mentioned Wikiproject.
+A [Wikidata/EMEW project charter](https://viaeregiae.org/wiki/Wikidata-EMEW) governs the relationship between Viae Regiae and the above mentioned Wikiproject.
